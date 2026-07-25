@@ -1,0 +1,154 @@
+  body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      background: #f6f7fb;
+    }
+     .layout{
+      display: flex;
+      max-width: 1100px;
+      margin: 40px auto;
+      gap: 25px;
+    }    
+
+    /* Sidebar */
+    .sidebar {
+      width: 250px;
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+      .b-logout-btn {
+  background-color: red;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  align-self: flex-end;
+  /* margin: 10px 20px 0 0; */
+  border-radius: 5px;
+  transition: 0.3s;
+  width:95%;
+}
+
+.b-logout-btn:hover {
+  background-color: rgb(250, 75, 75);
+}
+
+    .profile-info {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .profile-circle {
+      width: 80px;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #e0f4e1;
+      border-radius: 50%;
+      font-size: 28px;
+      font-weight: 600;
+      color: #2d7a32;
+      margin: 0 auto 10px;
+    }
+
+    .profile-name {
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .sidebar ul li {
+      padding: 12px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 500;
+      color: #333;
+    }
+
+    .sidebar ul li a {
+  text-decoration: none;
+  color: #333;
+  display: block;
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 8px;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+/* Hover */
+.sidebar ul li a:hover {
+  background: #e0f4e1;
+  color: #2d7a32;
+}
+
+/* Active Page */
+.sidebar ul li a.active {
+  background: #e0f4e1;
+  color: #2d7a32;
+}
+
+
+    /* Main Content */
+    .main {
+      flex: 1;
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Logout red button */
+    .logout-btn {
+      background: #e41717;
+      color: #fff;
+      font-weight: 600;
+      padding: 10px 14px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      justify-content: center;
+      cursor: pointer;
+      border: none;
+      width: 100%;
+      margin-top: 30px;
+      transition: 0.3s;
+    }
+
+    .logout-btn:hover {
+      background: #c70e0e;
+    }
+    .main{flex:1;background:#fff;padding:22px;border-radius:12px;box-shadow:0 6px 18px rgba(15,15,15,0.06)}
+    .main h1{color:#2d7a32;margin-bottom:12px}
+
+    /* Orders list */
+    .orders-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px}
+    .order-card{border:1px solid #eef1ef;border-radius:10px;padding:14px}
+    .order-row{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+    .order-id{font-weight:700}
+    .order-status{padding:6px 10px;border-radius:8px;font-weight:700}
+    .status-delivered{background:#e6f7ea;color:#2d7a32}
+    .status-pending{background:#fff6e5;color:#b36b00}
+    .status-cancel{background:#fdecea;color:#b30f0f}
+
+    /* Empty state */
+    .empty{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:40px;text-align:center}
+    .empty svg{width:160px;height:160px;opacity:0.9;margin-bottom:18px}
+    .empty h3{font-size:20px;margin-bottom:8px;color:#333}
+    .empty p{color:#666}
+
+    /* Responsive */
+    @media (max-width:720px){
+      body{padding:16px}
+      .layout{flex-direction:column}
+      .sidebar{width:100%}
+    }

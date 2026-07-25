@@ -1,0 +1,192 @@
+/* 🌿 General Page */
+.product-body {
+  font-family: "Poppins", sans-serif;
+  background: #f4fff4;
+  min-height: 100vh;
+  padding-top: 90px;
+}
+
+/* 🌿 Farmer Navbar */
+.navbar {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 12px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .logo {
+  color: #2e7d32;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li a,
+.logout-btn {
+  text-decoration: none;
+  color: #2e7d32;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active,
+.logout-btn:hover {
+  background-color: #2e7d32;
+  color: white;
+}
+
+/* Responsive Navbar */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: 15px 25px;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .navbar ul li a,
+  .logout-btn {
+    width: 100%;
+    display: block;
+    text-align: center;
+  }
+}
+
+/* 🌿 Header */
+.page-header {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.mh2 {
+  color: #1b5e20;
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.myp {
+  color: #555;
+  font-size: 16px;
+}
+
+/* 🌿 Table */
+.mytbl {
+  width: 90%;
+  margin: 0 auto 50px;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 128, 0, 0.2);
+  overflow: hidden;
+}
+
+.mytbl th,
+.mytbl td {
+  padding: 14px;
+  text-align: left;
+  border-bottom: 1px solid #ddd;
+}
+
+.mytbl th {
+  background-color: #c8e6c9;
+  color: #1b5e20;
+  font-size: 16px;
+}
+
+.mytbl td {
+  font-size: 14px;
+  color: #333;
+}
+
+/* 🌿 Product Image */
+.mypimg {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* 🌿 Buttons */
+.btn {
+  border: none;
+  border-radius: 5px;
+  color: white;
+  padding: 6px 12px;
+  margin-right: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.edit-btn {
+  background-color: #0288d1;
+}
+.delete-btn {
+  background-color: #d32f2f;
+}
+.save-btn {
+  background-color: #2e7d32;
+}
+.cancel-btn {
+  background-color: gray;
+}
+
+.btn:hover {
+  opacity: 0.85;
+}
+
+/* 🌿 Editing Mode */
+.editing-row input {
+  width: 100%;
+  padding: 6px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+/* 🌿 Description Truncation */
+.desc-cell {
+  max-width: 250px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* 🌿 Responsive Table */
+@media (max-width: 768px) {
+  .mytbl {
+    width: 100%;
+    font-size: 13px;
+  }
+
+  .mypimg {
+    width: 50px;
+    height: 50px;
+  }
+}

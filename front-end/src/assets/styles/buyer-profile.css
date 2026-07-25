@@ -1,0 +1,135 @@
+ body {
+      font-family: "Poppins", sans-serif;
+      margin: 0;
+      background: #f6f7fb;
+    }
+
+       /* Layout */
+    .container {
+      display: flex;
+      max-width: 1100px;
+      margin: 40px auto;
+      gap: 25px;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 250px;
+      background: #fff;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .b-logout-btn {
+  background-color: red;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  align-self: flex-end;
+  /* margin: 10px 20px 0 0; */
+  border-radius: 5px;
+  transition: 0.3s;
+  width:95%;
+}
+
+.b-logout-btn:hover {
+  background-color: rgb(250, 75, 75);
+}
+
+    .profile-info {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .profile-circle {
+      width: 80px;
+      height: 80px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #e0f4e1;
+      border-radius: 50%;
+      font-size: 28px;
+      font-weight: 600;
+      color: #2d7a32;
+      margin: 0 auto 10px;
+    }
+
+    .profile-name {
+      font-size: 18px;
+      font-weight: 600;
+    }
+
+    .sidebar ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .sidebar ul li {
+      padding: 12px 15px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 500;
+      color: #333;
+    }
+
+    .sidebar ul li.active,
+    .sidebar ul li:hover {
+      background: #e0f4e1;
+      color: #2d7a32;
+    }
+
+    /* Main Content */
+    .main {
+      flex: 1;
+      background: #fff;
+      padding: 25px;
+      border-radius: 12px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .main-title {
+      font-size: 22px;
+      font-weight: 600;
+      color: #2d7a32;
+      margin-bottom: 20px;
+    }
+
+    .info-box {
+      background: #f8f8f8;
+      padding: 17px 20px;
+      border-radius: 8px;
+      margin-bottom: 15px;
+    }
+
+    footer {
+      text-align: center;
+      background: #0d0d0d;
+      color: #fff;
+      padding: 12px;
+      margin-top: 40px;
+    }
+
+    /* Logout red button */
+    .logout-btn {
+      background: #e41717;
+      color: #fff;
+      font-weight: 600;
+      padding: 10px 14px;
+      border-radius: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      justify-content: center;
+      cursor: pointer;
+      border: none;
+      width: 100%;
+      margin-top: 30px;
+      transition: 0.3s;
+    }
+
+    .logout-btn:hover {
+      background: #c70e0e;
+    }

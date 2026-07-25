@@ -1,0 +1,184 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  background-color: #fefefe;
+  padding: 0;
+}
+
+/* Logout Button */
+.dlogout-btn {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: darkgreen;
+  color: white;
+  padding: 8px 16px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.dlogout-btn:hover {
+  background: #006400;
+  transform: scale(1.05);
+}
+
+/* Layout */
+.dashboard {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 220px;
+  background-color: darkgreen;
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar ul li {
+  margin-bottom: 15px;
+}
+
+.sidebar ul li a,
+.sidebar ul li button {
+  display: block;
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  width: 100%;
+  padding: 8px 10px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.sidebar-admin ul li a:hover,
+.sidebar-admin ul li button:hover {
+  background: #145214;
+}
+
+/* Main container */
+.ad-container {
+  flex: 1;
+  padding: 30px;
+}
+
+/* Header */
+.ad-header-admin {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+  gap: 15px;
+  /* margin-top: 40px; */
+}
+
+h1 {
+  margin-left: 20px;
+  color: darkgreen;
+}
+
+.search-input {
+  margin-left: 50px;
+  padding: 10px;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* Table */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  /* margin-top: 30px; */
+}
+
+thead {
+  background: darkgreen;
+  color: #fff;
+}
+
+th, td {
+  padding: 12px;
+  border: 1px solid #eee;
+  text-align: center;
+  font-size: 15px;
+  vertical-align: middle;
+}
+
+tbody tr:nth-child(even) {
+  background: #f9f9f9;
+}
+
+tbody tr:hover {
+  background: #f1f7f1;
+  transition: 0.2s;
+}
+
+/* Action buttons */
+td.action-cell {
+  text-align: center;
+  white-space: nowrap;
+  width: 130px;
+}
+
+.action-btn {
+  padding: 6px 12px;
+  margin: 2px;
+  font-size: 14px;
+  font-weight: 600;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, opacity 0.3s ease;
+}
+
+.delete-btn {
+  background-color: #dc3545;
+  color: white;
+}
+
+.delete-btn:hover {
+  background-color: #b52a37;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header-admin {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .search-input {
+    width: 100%;
+  }
+
+  table {
+    margin-left: 0;
+  }
+}

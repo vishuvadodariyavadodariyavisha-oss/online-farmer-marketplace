@@ -1,0 +1,149 @@
+/* 🌿 Same Navbar Styling */
+.navbar {
+  width: 100%;
+  background-color: #ffffff;
+  padding: 12px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .logo {
+  color: #2e7d32;
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar ul li a {
+  text-decoration: none;
+  color: #2e7d32;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 8px 12px;
+  border-radius: 6px;
+  transition: 0.3s ease;
+}
+
+.navbar ul li a:hover,
+.navbar ul li a.active {
+  background-color: #2e7d32;
+  color: white;
+}
+
+/* Responsive navbar */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    padding: 15px 25px;
+  }
+
+  .navbar ul {
+    flex-direction: column;
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  .navbar ul li a {
+    width: 100%;
+    display: block;
+  }
+}
+
+/* 🌿 Page Background */
+.farmer-orders {
+  padding-top: 90px;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #eafbea, #d6f5d6);
+  font-family: 'Poppins', sans-serif;
+}
+
+/* 🌿 Main Content */
+.orders-container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 128, 0, 0.15);
+  margin-top: 30px;
+}
+
+.title {
+  font-size: 26px;
+  color: #2e7d32;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* 🌿 Orders Table */
+.orders-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 10px;   /* gap between rows */
+  margin-top: 20px;
+  font-size: 18px;
+}
+
+.orders-table thead th {
+  padding: 16px;
+  background: #2e7d32;
+  color: white;
+  font-weight: 700;
+  text-align: center;
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+}
+
+.orders-table tbody tr {
+  background: #ffffff;
+  box-shadow: 0 4px 10px rgba(0, 128, 0, 0.15);
+  border-radius: 12px;
+}
+
+.orders-table td {
+  padding: 16px;
+  text-align: center;
+  color: #333;
+  border-bottom: none;
+}
+
+/* Round corners on row */
+.orders-table tbody tr td:first-child {
+  border-top-left-radius: 12px;
+  border-bottom-left-radius: 12px;
+}
+
+.orders-table tbody tr td:last-child {
+  border-top-right-radius: 12px;
+  border-bottom-right-radius: 12px;
+}
+
+/* Status Dropdown */
+.status-dropdown {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #2e7d32;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.status-dropdown:focus {
+  outline: none;
+  border-color: #43a047;
+  box-shadow: 0 0 6px rgba(67, 160, 71, 0.5);
+}

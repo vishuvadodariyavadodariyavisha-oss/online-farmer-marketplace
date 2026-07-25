@@ -1,0 +1,215 @@
+/* 🌿 RESET */
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 🌿 Registration Body */
+body.registration-body {
+  font-family: "Segoe UI", sans-serif;
+  background: url("../images/registration-bg.jpg") no-repeat center/cover;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(3px);
+}
+
+/* 🌿 Container */
+.regi-container {
+  width: 100%;
+  padding: 30px 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* 🌿 Registration Card */
+.regi-card {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 50px 60px;
+  border-radius: 18px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.25);
+  max-width: 500px;
+  width: 100%;
+  transition: all 0.3s ease;
+}
+
+.regi-card:hover {
+  transform: scale(1.02);
+}
+
+/* 🌿 Title */
+.regi-title {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #333;
+  font-weight: 700;
+}
+
+/* 🌿 Input Group */
+.regi-input-group {
+  position: relative;
+  margin-bottom: 22px;
+}
+
+.regi-input-group input {
+  width: 100%;
+  padding: 14px 45px 14px 15px;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  font-size: 15px;
+  background: #f8f9fa;
+  transition: all 0.3s;
+}
+
+.regi-input-group input:focus {
+  outline: none;
+  border-color: #f9c80e;
+  background: #fff;
+  box-shadow: 0 0 6px rgba(249, 200, 14, 0.3);
+}
+
+.regi-icon {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #999;
+  font-size: 16px;
+}
+
+/* 🌿 Role Options */
+.regi-role-group {
+  margin-bottom: 25px;
+}
+
+.regi-role-label {
+  font-weight: 600;
+  margin-bottom: 10px;
+  display: block;
+  font-size: 15px;
+}
+
+.regi-role-options {
+  display: flex;
+  gap: 10px;
+}
+
+.regi-role-option {
+  flex: 1;
+  text-align: center;
+  background: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 12px 0;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.regi-role-option:hover {
+  background: #fff8dc;
+  border-color: #f9c80e;
+}
+
+/* 🌿 Terms */
+.regi-terms {
+  text-align: center;
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.regi-terms-link {
+  color: #f9c80e;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.regi-terms-link:hover {
+  text-decoration: underline;
+}
+
+/* 🌿 Submit Button */
+.regi-btn {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(135deg, #f9c80e, #f6b93b);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.regi-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(249, 200, 14, 0.4);
+}
+
+/* 🌿 Message Box */
+.regi-message {
+  margin-top: 20px;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 15px;
+  text-align: center;
+  font-weight: 500;
+  animation: fadeIn 0.3s ease-in;
+}
+
+.regi-message.success {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.regi-message.error {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-5px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 🌿 Login Link */
+.regi-login-link {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 15px;
+}
+
+.regi-login-link a {
+  color: #333;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.regi-login-link a:hover {
+  color: #f9c80e;
+}
+
+/* 🌿 Responsive */
+@media (max-width: 600px) {
+  .regi-card {
+    padding: 35px 25px;
+  }
+
+  .regi-role-options {
+    flex-direction: column;
+  }
+}

@@ -1,0 +1,105 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Hero Section */
+.aboutus-hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background: url("../images/about.jpg") center/cover no-repeat;
+  color: white;
+  padding: 100px 20px;
+  position: relative;
+}
+
+.aboutus-hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.aboutus-heading,
+.aboutus-subtext {
+  position: relative;
+  z-index: 1;
+  animation: aboutus-fadeSlide 1s ease forwards;
+}
+
+.aboutus-heading {
+  font-size: 3em;
+  margin-bottom: 10px;
+}
+
+.aboutus-subtext {
+  font-size: 1.2em;
+}
+
+/* About Content */
+.aboutus-content {
+  max-width: 900px;
+  margin: 50px auto;
+  padding: 0 20px;
+  color: #333;
+}
+
+.aboutus-title {
+  color: #f9c80e;
+  margin-top: 40px;
+  margin-bottom: 15px;
+  font-size: 1.8em;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: aboutus-fadeUp 0.8s forwards;
+}
+
+.aboutus-text {
+  line-height: 1.8;
+  margin-bottom: 20px;
+  opacity: 0;
+  transform: translateY(10px);
+  animation: aboutus-fadeUp 0.8s forwards;
+}
+
+/* Sequential fade animation for paragraphs */
+.aboutus-text:nth-of-type(1) { animation-delay: 0.1s; }
+.aboutus-text:nth-of-type(2) { animation-delay: 0.3s; }
+.aboutus-text:nth-of-type(3) { animation-delay: 0.5s; }
+.aboutus-text:nth-of-type(4) { animation-delay: 0.7s; }
+.aboutus-text:nth-of-type(5) { animation-delay: 0.9s; }
+.aboutus-text:nth-of-type(6) { animation-delay: 1.1s; }
+.aboutus-text:nth-of-type(7) { animation-delay: 1.3s; }
+.aboutus-text:nth-of-type(8) { animation-delay: 1.5s; }
+
+/* Animations */
+@keyframes aboutus-fadeSlide {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes aboutus-fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

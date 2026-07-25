@@ -1,0 +1,32 @@
+Difference between relative, absolute, fixed, and sticky positioning
+Relative: Positioned according to the normal flow of the document. You can use top, right, etc., to move it relative to its original position without affecting surrounding elements.
+
+Absolute: Removed from the normal document flow. It is positioned relative to its nearest positioned ancestor (anything other than static).
+
+Fixed: Removed from the flow and positioned relative to the viewport (the screen). It stays in the same place even when you scroll.
+
+Sticky: A hybrid. It acts like relative until the user scrolls to a specific point, then it "sticks" like fixed within its parent container.
+
+2. Difference between inline, block, and inline-block elements
+Block: Starts on a new line and takes up the full width available (e.g., <div>, <h1>, <p>).
+
+Inline: Takes up only as much width as necessary and does not start on a new line. You cannot set width/height on these (e.g., <span>, <a>).
+
+Inline-block: Like inline (sits next to other elements), but you can set a specific width and height.
+
+3. CSS Flexbox vs. Grid
+Flexbox (1D): Best for aligning items in a single row or column. Use it for navigation bars or centering items.
+
+Grid (2D): Best for complex layouts with both rows and columns simultaneously. Use it for full-page structures.
+
+4. Difference between var, let, and const
+var: Function-scoped, can be redeclared, and is hoisted. (Avoid in modern JS).
+
+let: Block-scoped and can be reassigned.
+
+const: Block-scoped and cannot be reassigned.
+
+6. Difference between == and ===
+== (Abstract Equality): Compares values after converting them to a common type (e.g., 5 == "5" is true).
+
+=== (Strict Equality): Compares both value and type (e.g., 5 === "5" is false).
